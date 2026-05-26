@@ -1,0 +1,25 @@
+# Foundry build artifacts
+out/
+cache/
+broadcast/
+
+# Forge dependencies (managed via .gitmodules)
+# Don't commit lib/ contents — clones via `forge install` / `git submodule update --init`
+
+# Environment & secrets
+.env
+.env.local
+
+# User-generated certificates (may include addresses)
+certificates/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
+
+# Logs
+*.log
+/tmp/
